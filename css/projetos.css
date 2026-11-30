@@ -490,3 +490,8 @@
 
 }
 
+
+/* Mockups em animação não alargam a página no celular */
+.projetos {
+    overflow-x: clip;
+}
