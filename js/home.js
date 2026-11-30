@@ -1,5 +1,5 @@
 const CONFIG = {
-    textos: ["Desenvolvedor Júnior", "Engenheiro de Software"],
+    textos: ["Desenvolvedor Full Stack", "Dev com IA", "Engenheiro de Software"],
     velocidades: {
         digitacao: 100,
         deletacao: 50,
@@ -310,9 +310,10 @@ const CompetenciasAnimation = {
 
 const PaginacaoCompetencias = {
     pagAtual: 1,
-    total: 2,
+    total: 1,
 
     inicializar() {
+        this.total = document.querySelectorAll('.competencias-pagina').length;
         document.querySelectorAll('.pag-dot').forEach(dot => {
             dot.addEventListener('click', () => this.irPara(Number(dot.dataset.pag)));
         });
