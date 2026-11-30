@@ -1548,3 +1548,82 @@
         overflow-wrap: anywhere;
     }
 }
+
+/* ===== Ajustes de responsividade ===== */
+
+/* Desktop médio: badge "Full Stack Dev" não pode sair da tela */
+@media (min-width: 1025px) and (max-width: 1439px) {
+    .badge-topo {
+        right: -6%;
+    }
+}
+
+/* Tablet e celular grande: badges nas bordas da foto, sem cobrir o rosto,
+   e espaço para a órbita não encostar no título */
+@media (min-width: 481px) and (max-width: 768px) {
+    .foto-perfil {
+        margin: 60px 0 64px;
+    }
+
+    .badge {
+        font-size: 0.8rem;
+        padding: 8px 16px;
+        gap: 6px;
+    }
+
+    .badge-topo {
+        top: 4%;
+        right: -40%;
+    }
+
+    .badge-base {
+        bottom: 4%;
+        left: -40%;
+    }
+}
+
+/* Celulares pequenos: texto digitando cabe em uma linha */
+@media (max-width: 360px) {
+    .texto-digitando {
+        font-size: 1.05rem !important;
+        white-space: nowrap;
+    }
+}
+
+/* Animação de entrada do texto "Sobre" sem empurrar a página para o lado no celular */
+@media (max-width: 900px) {
+    .sobre-texto {
+        transform: translateY(24px);
+    }
+
+    .sobre-texto.visivel {
+        transform: translateY(0);
+    }
+}
+
+/* Órbita no celular: proporcional à tela, centralizada na foto
+   e com espaço para não cruzar o título */
+@media (max-width: 480px) {
+    .foto-perfil {
+        margin: 56px 0 60px;
+    }
+
+    .orbita {
+        width: min(280px, calc(100vw - 40px));
+        height: min(280px, calc(100vw - 40px));
+        margin: 0;
+        transform: translate(-50%, -50%);
+    }
+
+    .foto-perfil img {
+        width: min(180px, calc(100vw - 140px));
+        height: min(180px, calc(100vw - 140px));
+    }
+}
+
+/* Tablet em paisagem: órbita não cruza o título */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .foto-perfil {
+        margin: 40px 0 44px !important;
+    }
+}

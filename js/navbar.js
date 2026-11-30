@@ -30,7 +30,7 @@ linksNavegacao.forEach(link => {
 });
 
 window.addEventListener('resize', () => {
-  if (window.innerWidth > 768) {
+  if (window.innerWidth > 1024) {
     botaoHamburguer.classList.remove('ativo');
     menuNavegacao.classList.remove('ativo');
   }

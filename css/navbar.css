@@ -327,3 +327,24 @@
         gap: 25px;
     }
 }
+
+/* Menu mobile fechado não fica fora da tela (evita rolagem lateral) */
+@media (max-width: 1024px) {
+    .menu-navegacao {
+        right: 0;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .menu-navegacao.ativo {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    .item-navegacao {
+        transform: translateX(20px);
+    }
+}
